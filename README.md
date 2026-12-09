@@ -30,7 +30,6 @@ Chikote Up es una plataforma web de descubrimiento gastronómico que integra ges
   - Visual Studio Code
   - PHPStorm
   - MySQL
-  - [ Debian 13.7.0 ] Oracle VirtualBox
 
 ### Estructura del Repositorio
 
